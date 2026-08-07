@@ -4,51 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Personal Information</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        Job Application Form
+    <header class="site-header"><div class="brand"><span class="brand-mark">A</span> Ang Careers</div>
     </header>
-    <nav>
+    <nav class="site-nav" aria-label="Application steps">
         <ul>
-            <li><a href="/index.html">Home</a></li>
-            <li><a href="/personal-information.html">Personal Information</a></li>
-            <li><a href="/position.html">Position</a></li>
-            <li><a href="/experience.html">Experience</a></li>
-            <li><a href="/educational-skills.html">Educational Skills</a></li>
+            <li><a href="index.html">Home</a></li><li><a href="personal-information.html" aria-current="page">Personal Information</a></li><li><a href="position.html">Position</a></li><li><a href="experience.html">Experience</a></li><li><a href="educational-skills.html">Educational Skills</a></li>
         </ul>
     </nav>
-    <main>
-        <h1>Personal Information</h1>
-        <form action="/position.html" method="get">
-            <label for="firstName">First Name:</label>
-            <input type="text" id="firstName" name="firstName" placeholder="Juan" required><br><br>
+    <main class="page"><div class="form-intro"><p class="eyebrow">Step 1 of 4</p><h1>Personal information</h1><p>Let’s start with the details we need to get in touch with you.</p></div>
+        <form class="application-form" action="position.html" method="get">
+            <section class="form-section"><div class="field-grid">
+            <div class="field"><label for="firstName">First Name</label><input type="text" id="firstName" name="firstName" placeholder="Juan" required></div>
 
-            <label for="lastName">Last Name:</label>
-            <input type="text" id="lastName" name="lastName" placeholder="Dela Cruz" required><br><br>
+            <div class="field"><label for="lastName">Last Name</label><input type="text" id="lastName" name="lastName" placeholder="Dela Cruz" required></div>
 
-            <label for="dateOfBirth">Date of Birth:</label>
-            <input type="date" id="dateOfBirth" name="dateOfBirth" required><br><br>
+            <div class="field"><label for="dateOfBirth">Date of Birth</label><input type="date" id="dateOfBirth" name="dateOfBirth" required></div>
 
-            <label for="email">Email Address:</label>
-            <input type="email" id="email" name="email" placeholder="jdelacruz@example.com" required><br><br>
+            <div class="field"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="jdelacruz@example.com" required></div>
 
-            <label for="phone">Phone Number:</label>
-            <input type="tel" id="phone" name="phone" placeholder="09123456789" required><br><br>
+            <div class="field"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="09123456789" required></div>
 
-            <label for="address">Address:</label>
-            <input type="text" id="address" name="address" placeholder="123 Main St, City, Country" required><br><br>
+            <div class="field"><label for="address">Address</label><input type="text" id="address" name="address" placeholder="123 Main St, City, Country" required></div>
 
-            <label for="city">Citizenship:</label>
-            <input type="text" id="city" name="city" placeholder="Filipino" required><br><br>
+            <div class="field"><label for="city">Citizenship</label><input type="text" id="city" name="city" placeholder="Filipino" required></div>
 
-            <label for="photo">Upload Photo:</label>
-            <input type="file" id="photo" name="photo" accept="image/*" required><br><br>
+            <div class="field"><label for="photo">Upload Photo</label><input type="file" id="photo" name="photo" accept="image/*" required></div>
 
-            <button type="submit">Submit</button>
+            </div></section><div class="form-actions"><button class="button" type="submit">Continue to position</button></div>
         </form>
     </main>
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Ang Job Application Form. All rights reserved.</p>
     </footer>
 </body>

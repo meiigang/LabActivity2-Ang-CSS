@@ -4,46 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Position</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        Job Application Form
+    <header class="site-header"><div class="brand"><span class="brand-mark">A</span> Ang Careers</div>
     </header>
-    <nav>
+    <nav class="site-nav" aria-label="Application steps">
         <ul>
-            <li><a href="/index.html">Home</a></li>
-            <li><a href="/personal-information.html">Personal Information</a></li>
-            <li><a href="/position.html">Position</a></li>
-            <li><a href="/experience.html">Experience</a></li>
-            <li><a href="/educational-skills.html">Educational Skills</a></li>
+            <li><a href="index.html">Home</a></li><li><a href="personal-information.html">Personal Information</a></li><li><a href="position.html" aria-current="page">Position</a></li><li><a href="experience.html">Experience</a></li><li><a href="educational-skills.html">Educational Skills</a></li>
         </ul>
     </nav>
-    <main>
-        <h1>Position</h1>
-        <form action="/experience.html" method="get">
-            <label for="position">Position applied for:</label>
-            <input type="text" id="position" name="position" placeholder="Software Engineer" required><br><br>
-
-            <label for="department">Department:</label>
-            <select id="department" name="department" required>
+    <main class="page"><div class="form-intro"><p class="eyebrow">Step 2 of 4</p><h1>Position preferences</h1><p>Tell us where you see yourself making an impact.</p></div>
+        <form class="application-form" action="experience.html" method="get"><section class="form-section"><div class="field-grid">
+            <div class="field"><label for="position">Position applied for</label><input type="text" id="position" name="position" placeholder="Software Engineer" required></div>
+            <div class="field"><label for="department">Department</label><select id="department" name="department" required>
                 <option value="">Select a department</option>
                 <option value="hr">Human Resources</option>
                 <option value="it">Information Technology</option>
                 <option value="finance">Finance</option>
                 <option value="marketing">Marketing</option>
                 <option value="sales">Sales</option>
-            </select><br><br>
-
-            <label for="employmentTypePartTime">Desired Employment Type:</label><br>
-            <input type="radio" id="employmentTypePartTime" name="employmentType" value="part-time" required>
-            <label for="employmentTypePartTime">Part-time</label><br>
-            <input type="radio" id="employmentTypeFullTime" name="employmentType" value="full-time" required>
-            <label for="employmentTypeFullTime">Full-time</label><br><br>
-
-            <button type="submit">Submit</button>
+            </select></div>
+            <fieldset class="field field--full"><legend>Desired employment type</legend><div class="choice-row"><label for="employmentTypePartTime"><input type="radio" id="employmentTypePartTime" name="employmentType" value="part-time" required> Part-time</label><label for="employmentTypeFullTime"><input type="radio" id="employmentTypeFullTime" name="employmentType" value="full-time" required> Full-time</label></div></fieldset>
+            </div></section><div class="form-actions"><button class="button" type="submit">Continue to experience</button></div>
         </form>
     </main>
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Ang Job Application Form. All rights reserved.</p>
     </footer>
 </body>
