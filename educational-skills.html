@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educational Skills</title>
+</head>
+<body>
+    <header>
+        Job Application Form
+    </header>
+    <nav>
+        <ul>
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/personal-information.html">Personal Information</a></li>
+            <li><a href="/position.html">Position</a></li>
+            <li><a href="/experience.html">Experience</a></li>
+            <li><a href="/educational-skills.html">Educational Skills</a></li>
+        </ul>
+    </nav>
+    <main>
+        <h1>Educational Skills</h1>
+        <form action="/index.html" method="get">
+            <section>
+                <h2>Educational Background</h2>
+                <label for="highestDegree">Highest Degree:</label>
+                <input type="text" id="highestDegree" name="highestDegree" required placeholder="Bachelor of Science in Computer Science"><br><br>
+
+                <label for="university">University/College:</label>
+                <input type="text" id="university" name="university" required placeholder="Ateneo de Davao University"><br><br>
+
+                <label for="graduationYear">Graduation Year:</label>
+                <input type="number" id="graduationYear" name="graduationYear" required placeholder="2026"><br><br>
+
+                <label for="skills">Skills:</label>
+                <textarea id="skills" name="skills" rows="4" cols="50" placeholder="List your skills here..." required></textarea><br><br>
+            </section>
+
+            <section>
+                <h2>Related Documents</h2>
+                <label for="resume">Upload Portfolio:</label>
+                <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx"><br><br>
+
+                <label for="certificates">Upload Certificates:</label>
+                <input type="file" id="certificates" name="certificates" accept=".pdf,.jpg,.png"><br><br>
+            </section>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2026 Ang Job Application Form. All rights reserved.</p>
+    </footer>
+</body>
+</html>
